@@ -36,14 +36,14 @@
 
 ## 📱 تواصل معي وتابعني (Connect with Me)
 
-| المنصة | رابط الحساب / المحتوى 
+| المنصة | رابط الحساب / المحتوى |
 | :--- | :--- |
-الموقع الحالي علي دومين [engautoagency.com](https://engautoagency.com)
-| 🌐 **الموقع الشخصي** | https://www.facebook.com/ashusseinaly/ |
-| 🎥 **يوتيوب (عمرات وصيانة)** | [Assem Hussein على YouTube](https://www.youtube.com/@Assem_Hussein) |
-| 🎵 **تيك توك** | [@assem_hussein على TikTok](https://www.tiktok.com/@assem_hussein) |
-| 📸 **إنستجرام** | [@assem.hussein على Instagram](https://www.instagram.com/assem.hussein/) |
-| 📘 **صفحة الفيسبوك الرسمية** |https://www.facebook.com/engautoagency/ |
+| 🔧 **موقع الورشة الرسمي** | [engautoagency.com](https://engautoagency.com/) |
+| 🌐 **الموقع الشخصي** | [فيسبوك الشخصي](https://facebook.com) |
+| 🎥 **يوتيوب (عمرات وصيانة)** | [Assem Hussein على YouTube](https://youtube.com) |
+| 🎵 **تيك توك** | [@assem_hussein على TikTok](https://tiktok.com) |
+| 📸 **إنستجرام** | [@assem.hussein على Instagram](https://instagram.com) |
+| 📘 **صفحة الفيسبوك الرسمية** | [صفحة الوكالة الهندسية](https://facebook.com) |
 
 ---
 *بناء وإدارة: عاصم حسين (الأخطبوط الراقص) — جميع الحقوق محفوظة 2026.*
