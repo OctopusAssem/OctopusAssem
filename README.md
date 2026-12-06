@@ -37,7 +37,7 @@
 
 | المنصة | رابط الحساب / المحتوى 
 | :--- | :--- |
-| 🛠️ **موقع الورشة الرسمي** | [((https://engautoagency.com/)) |
+الموقع الحالي علي دومين [engautoagency.com](https://engautoagency.com)
 | 🌐 **الموقع الشخصي** | https://www.facebook.com/ashusseinaly/ |
 | 🎥 **يوتيوب (عمرات وصيانة)** | [Assem Hussein على YouTube](https://www.youtube.com/@Assem_Hussein) |
 | 🎵 **تيك توك** | [@assem_hussein على TikTok](https://www.tiktok.com/@assem_hussein) |
