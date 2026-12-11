@@ -48,12 +48,12 @@
 | المنصة | رابط الحساب / المحتوى |
 | :--- | :--- |
 | 🔧 **موقع الورشة الرسمي** | [engautoagency.com](https://engautoagency.com/) |
-| 🌐 **الموقع الشخصي** | [octopusassem.github.io](https://octopusassem.github.io/) |
+| 👤 **فيسبوك شخصي** | [ashusseinaly](https://www.facebook.com/ashusseinaly/) |
 | 🎥 **يوتيوب (عمرات وصيانة)** | [@Assem_Hussein على YouTube](https://www.youtube.com/@Assem_Hussein) |
 | 🎵 **تيك توك** | [@assem_hussein على TikTok](https://www.tiktok.com/@assem_hussein) |
 | 📸 **إنستجرام** | [@assem.hussein على Instagram](https://www.instagram.com/assem.hussein/) |
 | 📘 **صفحة الفيسبوك الرسمية** | [عمرات موتور — الوكالة الهندسية](https://www.facebook.com/engautoagency) |
-| 👤 **فيسبوك شخصي** | [ashusseinaly](https://www.facebook.com/ashusseinaly/) |
+
 
 ---
 *بناء وإدارة: عاصم حسين (الأخطبوط الراقص) — جميع الحقوق محفوظة 2026.*
