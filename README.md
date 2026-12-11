@@ -52,7 +52,7 @@
 | 🎥 **يوتيوب (عمرات وصيانة)** | [@Assem_Hussein على YouTube](https://www.youtube.com/@Assem_Hussein) |
 | 🎵 **تيك توك** | [@assem_hussein على TikTok](https://www.tiktok.com/@assem_hussein) |
 | 📸 **إنستجرام** | [@assem.hussein على Instagram](https://www.instagram.com/assem.hussein/) |
-| 📘 **صفحة الفيسبوك الرسمية** | [عمرات موتور — الوكالة الهندسية](https://www.facebook.com/cars.fix.and.repair/) |
+| 📘 **صفحة الفيسبوك الرسمية** | [عمرات موتور — الوكالة الهندسية](https://www.facebook.com/engautoagency) |
 | 👤 **فيسبوك شخصي** | [ashusseinaly](https://www.facebook.com/ashusseinaly/) |
 
 ---
